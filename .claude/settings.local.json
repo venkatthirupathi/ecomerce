@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx prisma *)",
+      "Bash(npx ts-node *)",
+      "Bash(npx tsx *)",
+      "Bash(npm run *)",
+      "Read(//c/Users/AppData/Local/Temp/claude/C--Users-2487428-Downloads-Project1/08acbf0f-aa6f-4b30-96fb-d1b88316a16c/tasks/**)",
+      "Bash(Read \"C:\\\\Users\\\\2487428\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\C--Users-2487428-Downloads-Project1\\\\08acbf0f-aa6f-4b30-96fb-d1b88316a16c\\\\tasks\\\\bwyjdqx60.output\")"
+    ]
+  }
+}
